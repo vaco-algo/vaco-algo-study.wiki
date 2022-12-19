@@ -1,6 +1,6 @@
 ## 바코 알고 스터디
 
-[바코 알고 스터디란?](https://github.com/vaco-algo/vaco-algo-study)
+[바코 알고 스터디란?](https://github.com/vaco-algo/vaco-algo-study/wiki)
 
 [알고리즘 문제 리스트](https://github.com/vaco-algo/vaco-algo-study/wiki/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-%EB%AC%B8%EC%A0%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
 
